@@ -1,0 +1,14 @@
+Copyright (c) 2026 Erin (github.com/Erin-Vindo). All rights reserved.
+
+This repository contains a playable build of the game "Humanity". It is
+published so that the game can be played in a web browser.
+
+No licence is granted to copy, modify, distribute, republish, or create
+derivative works from any part of it (including the game files, code, text,
+data or design), in whole or in part, without the prior written permission of
+the copyright holder.
+
+The Godot Engine runtime included in the build (index.wasm, index.js and
+index.audio.worklet.js) is copyright (c) 2014-present Godot Engine
+contributors and (c) 2007-2014 Juan Linietsky, Ariel Manzur, and is used
+under the MIT licence: https://godotengine.org/license
