@@ -1,6 +1,6 @@
 # Humanity
 
-**Play in your browser:** https://erin-vindo.github.io/Humanity/
+**Play in your browser:** https://gth-ems-dev.github.io/Humanity/
 
 Humanity is an early prototype (version 0.1.23, alpha) of a strategy game about people deciding where to live. Families settle the land, trade, mix, fall out and fight; peoples grow apart into new tongues and draw together when outsiders threaten. You lead one civilisation among six and steer it, while its people largely choose for themselves.
 
@@ -23,6 +23,6 @@ This repository holds only the playable web build. It needs a desktop browser; i
 
 ## Copyright
 
-© 2026 Erin (github.com/Erin-Vindo). All rights reserved. See [LICENSE](LICENSE).
+© 2026 Erin (github.com/gth-ems-dev). All rights reserved. See [LICENSE](LICENSE).
 
 Built with the [Godot Engine](https://godotengine.org) (MIT licence).
