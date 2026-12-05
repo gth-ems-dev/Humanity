@@ -2,7 +2,7 @@
 
 **Play in your browser:** https://gth-ems-dev.github.io/Humanity/
 
-Humanity is an early prototype (version 0.2.2, alpha) of a strategy game about people deciding where to live. Families settle the land, trade, mix, fall out and fight; peoples grow apart into new tongues and draw together when outsiders threaten. You lead one civilisation among six and steer it, while its people largely choose for themselves.
+Humanity is an early prototype (version 0.2.3, alpha) of a strategy game about people deciding where to live. Families settle the land, trade, mix, fall out and fight; peoples grow apart into new tongues and draw together when outsiders threaten. You lead one civilisation among six and steer it, while its people largely choose for themselves.
 
 This repository holds only the playable web build. It needs a desktop browser; it runs more slowly than the desktop version, and there is no saving yet.
 
